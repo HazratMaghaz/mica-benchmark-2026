@@ -1,0 +1,3 @@
+7f421c7de4004751152197c2011e25dff91196b91b47852f8d744b8f18eb064e  ${MICA_BENCHMARK_ROOT}/02_repositories/EMProt/emprot/weights/model_aa
+de19f84c8c173ef5b21b743ec589f6f510d35292a60c5ad700b98bff146aedea  ${MICA_BENCHMARK_ROOT}/02_repositories/EMProt/emprot/weights/model_all_atom
+5f9830ddf73201464b5bf502bbcd7eed68731a1e4af7d24e29c503478671e8e5  ${MICA_BENCHMARK_ROOT}/02_repositories/EMProt/emprot/weights/model_mc

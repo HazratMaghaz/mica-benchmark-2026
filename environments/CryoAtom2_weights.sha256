@@ -1,0 +1,3 @@
+a2ff8a2ffd0ea7bcee5d940cb4883db31e91e945bf37f336004cd484f1c9e60a  ${MICA_BENCHMARK_ROOT}/02_repositories/CryoAtom/CryoAtom2/checkpoint/CryoNet_no_seq.pth
+6c125027cadd8546b7bfaecf9bbdeff105a25f227a342ca1447b58c4e39f7788  ${MICA_BENCHMARK_ROOT}/02_repositories/CryoAtom/CryoAtom2/checkpoint/CryoNet.pth
+7b410e9d7d7e7db9d21ac6ae5d7cf4dbe45e5fd262798c681b184087eeb415f3  ${MICA_BENCHMARK_ROOT}/02_repositories/CryoAtom/CryoAtom2/checkpoint/RUNet.pth

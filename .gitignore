@@ -1,0 +1,30 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large experimental data, weights, predictions, evaluation logs, and runtime state
+02_repositories/
+03_datasets/
+06_predictions/
+07_evaluation/
+state/
+logs/
+*.map
+*.mrc
+*.map.gz
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.tar.gz
+*.zip
+
+# Local runtime state and secrets
+*.sqlite
+*.sqlite-journal
+*.bak*
+.env
+*.log
+results/reproduced/

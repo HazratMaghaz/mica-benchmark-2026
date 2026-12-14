@@ -1,0 +1,56 @@
+{
+  "project_root": "${MICA_BENCHMARK_ROOT}",
+  "conda_root": "${CONDA_ROOT}/envs",
+  "phenix_env_sh": "${PHENIX_ROOT}/phenix-2.2.1-6174/phenix_env.sh",
+  "phenix_bin": "${PHENIX_ROOT}/phenix-2.2.1-6174/phenix_bin",
+  "phenix_mica_eff": "${MICA_BENCHMARK_ROOT}/environments/phenix_2.2.1_MICA_v3.eff",
+  "usalign_bin": "${MICA_BENCHMARK_ROOT}/02_repositories/USalign/USalign",
+  "methods": {
+    "ModelAngelo": {
+      "env": "model_angelo",
+      "bin": "${CONDA_ROOT}/envs/model_angelo/bin/model_angelo",
+      "python": "${CONDA_ROOT}/envs/model_angelo/bin/python",
+      "repo": "${MICA_BENCHMARK_ROOT}/02_repositories/model-angelo",
+      "torch_home": "${MICA_BENCHMARK_ROOT}/03_datasets/model_weights/ModelAngelo",
+      "bundle_name": "nucleotides",
+      "bundle_path": "${MICA_BENCHMARK_ROOT}/03_datasets/model_weights/ModelAngelo/hub/checkpoints/model_angelo_v1.0/nucleotides",
+      "gpu_intensive": true
+    },
+    "CryoAtom2": {
+      "env": "CryoAtom2",
+      "bin": "${CONDA_ROOT}/envs/CryoAtom2/bin/cryoatom",
+      "python": "${CONDA_ROOT}/envs/CryoAtom2/bin/python",
+      "repo": "${MICA_BENCHMARK_ROOT}/02_repositories/CryoAtom",
+      "torch_home": "${MICA_BENCHMARK_ROOT}/03_datasets/model_weights/CryoAtom2",
+      "checkpoint_dir": "${MICA_BENCHMARK_ROOT}/02_repositories/CryoAtom/CryoAtom2/checkpoint",
+      "gpu_intensive": true
+    },
+    "EMProt": {
+      "env": "emprot",
+      "bin": "${CONDA_ROOT}/envs/emprot/bin/emprot",
+      "python": "${CONDA_ROOT}/envs/emprot/bin/python",
+      "repo": "${MICA_BENCHMARK_ROOT}/02_repositories/EMProt",
+      "weights_dir": "${MICA_BENCHMARK_ROOT}/02_repositories/EMProt/emprot/weights",
+      "threads": 4,
+      "gpu_intensive": true
+    },
+    "MICA": {
+      "env": "mica-gpu",
+      "python": "${CONDA_ROOT}/envs/mica-gpu/bin/python",
+      "repo": "${MICA_BENCHMARK_ROOT}/02_repositories/MICA",
+      "model_path": "${MICA_BENCHMARK_ROOT}/02_repositories/MICA/trained_models/MICA_best_model.pth",
+      "pulchra_path": "${MICA_BENCHMARK_ROOT}/02_repositories/MICA/modules/pulchra304/src/pulchra",
+      "mul_proc_num": 4,
+      "dock_workers": 8,
+      "gpu_intensive": true
+    },
+    "EModelX": {
+      "env": "EModelX",
+      "python": "${CONDA_ROOT}/envs/EModelX/bin/python",
+      "repo": "${MICA_BENCHMARK_ROOT}/02_repositories/EModelX",
+      "pulchra_path": "${MICA_BENCHMARK_ROOT}/02_repositories/EModelX/modules/pulchra304/src/pulchra",
+      "mul_proc_num": 4,
+      "gpu_intensive": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+diff --git a/utils/dock_in_map.py b/utils/dock_in_map.py
+index e729dc0..5b8b59a 100644
+--- a/utils/dock_in_map.py
++++ b/utils/dock_in_map.py
+@@ -176,7 +176,8 @@ class PhenixDockingProcessor:
+         """
+         model_name = os.path.basename(atomic_model)
+         cpu_cores = multiprocessing.cpu_count()
+-        optimal_nproc = min(max(int(cpu_cores * 0.6), 1), 48)
++        default_nproc = min(max(int(cpu_cores * 0.6), 1), 48)
++        optimal_nproc = int(os.environ.get('MICA_DOCK_NPROC', default_nproc))
+         
+         # Build Phenix command arguments
+         phenix_args = [

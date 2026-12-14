@@ -1,0 +1,31 @@
+stratum_type	stratum	method	n	tm_mean	tm_median	ca_qual_mean	seq_match_mean	cc_mask_mean
+oligomer_type	heteromer	ModelAngelo	8	0.6836	0.8022	78.53	88.59	0.6872
+oligomer_type	heteromer	CryoAtom2	8	0.807	0.955	88.51	93.11	0.6747
+oligomer_type	heteromer	EMProt	8	0.7869	0.917	79.26	84.39	0.6951
+oligomer_type	heteromer	EModelX_af2_colabfold	8	0.8639	0.9458	86.44	88.11	0.5106
+oligomer_type	heteromer	MICA_PowerFit	8	0.8626	0.9449	86.82	86.73	0.7259
+oligomer_type	homomer	ModelAngelo	13	0.893	0.9702	96.05	98.51	0.7212
+oligomer_type	homomer	CryoAtom2	13	0.9237	0.9913	97.95	98.22	0.7204
+oligomer_type	homomer	EMProt	13	0.9508	0.9733	94.8	97.91	0.7318
+oligomer_type	homomer	EModelX_af2_colabfold	13	0.9274	0.9755	96.26	96.02	0.5514
+oligomer_type	homomer	MICA_PowerFit	13	0.94	0.9803	96.84	96.75	0.8029
+oligomer_type	monomer	ModelAngelo	9	0.5636	0.4888	83.7	98.53	0.7153
+oligomer_type	monomer	CryoAtom2	9	0.7571	0.8447	98.33	98.73	0.7132
+oligomer_type	monomer	EMProt	9	0.866	0.9056	86.84	96.07	0.7163
+oligomer_type	monomer	EModelX_af2_colabfold	9	0.8752	0.9185	90.57	87.59	0.5177
+oligomer_type	monomer	MICA_PowerFit	9	0.9367	0.9469	94.47	94.7	0.7588
+resolution_tier	High (<=2.5A)	ModelAngelo	10	0.8641	0.9666	97.28	99.69	0.7271
+resolution_tier	High (<=2.5A)	CryoAtom2	10	0.9049	0.9953	98.61	99.31	0.7202
+resolution_tier	High (<=2.5A)	EMProt	10	0.9632	0.975	96.33	99.55	0.734
+resolution_tier	High (<=2.5A)	EModelX_af2_colabfold	10	0.9222	0.973	96.95	97.59	0.5401
+resolution_tier	High (<=2.5A)	MICA_PowerFit	10	0.9247	0.9713	96.84	97.91	0.8198
+resolution_tier	Low (>3.0A)	ModelAngelo	10	0.526	0.441	69.71	89.12	0.7107
+resolution_tier	Low (>3.0A)	CryoAtom2	10	0.7938	0.9697	89.18	92.7	0.6966
+resolution_tier	Low (>3.0A)	EMProt	10	0.7236	0.8633	72.76	83.52	0.7209
+resolution_tier	Low (>3.0A)	EModelX_af2_colabfold	10	0.8512	0.91	85.71	83.75	0.5064
+resolution_tier	Low (>3.0A)	MICA_PowerFit	10	0.8726	0.9362	87.01	85.6	0.7174
+resolution_tier	Mid (2.51-3.0A)	ModelAngelo	10	0.8249	0.9512	96.03	98.8	0.6934
+resolution_tier	Mid (2.51-3.0A)	CryoAtom2	10	0.829	0.9831	98.85	99.02	0.7014
+resolution_tier	Mid (2.51-3.0A)	EMProt	10	0.9582	0.972	95.72	98.18	0.6972
+resolution_tier	Mid (2.51-3.0A)	EModelX_af2_colabfold	10	0.911	0.9686	93.14	92.8	0.5447
+resolution_tier	Mid (2.51-3.0A)	MICA_PowerFit	10	0.9578	0.9731	96.51	96.88	0.7701

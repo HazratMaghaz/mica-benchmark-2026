@@ -1,0 +1,45 @@
+cohort	pdb_id	emdb_id	job_name	sequence_length	copies	reference_chains	results_directory
+engineering_stress_2026	9Y6N	72623	9Y6N_1	272	3	A, B, C	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/72623/AF3_results/9y6n_1
+main_2026	9LW1	63426	9LW1_1	297	2	A, B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/63426/AF3_results/9lw1_1
+main_2026	31EW	58351	31EW_1	566	2	A, B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/58351/AF3_results/31ew_1
+main_2026	9LRK	63337	9LRK_1	983	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/63337/AF3_results/9lrk_1
+main_2026	9OV1	70886	9OV1_1	313	6	A, B, C, D, E, F	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/70886/AF3_results/9ov1_1
+main_2026	25RV	80331	25RV_1	724	2	A, B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/80331/AF3_results/25rv_1
+main_2026	23BT	68840	23BT_1	285	4	A, B, C, D	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/68840/AF3_results/23bt_1
+main_2026	10WC	75498	10WC_1	326	6	A, B, C, D, E, F	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/75498/AF3_results/10wc_1
+main_2026	9VC0	64938	9VC0_1	260	4	A, B, C, D	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/64938/AF3_results/9vc0_1
+main_2026	27VE	81468	27VE_1	534	2	A, C	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/81468/AF3_results/27ve_1
+main_2026	27VE	81468	27VE_2	439	2	B, D	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/81468/AF3_results/27ve_2
+main_2026	22BV	68159	22BV_1	551	2	B, C	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/68159/AF3_results/22bv_1
+main_2026	22BV	68159	22BV_2	215	1	F	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/68159/AF3_results/22bv_2
+main_2026	23PY	69161	23PY_1	1520	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/69161/AF3_results/23py_1
+main_2026	9YYD	73630	9YYD_1	1375	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/73630/AF3_results/9yyd_1
+main_2026	22RM	68622	22RM_1	883	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/68622/AF3_results/22rm_1
+main_2026	9JBS	61324	9JBS_1	569	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/61324/AF3_results/9jbs_1
+main_2026	25QP	80306	25QP_1	318	4	A, B, C, D	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/80306/AF3_results/25qp_1
+main_2026	9UEJ	64083	9UEJ_1	384	4	A, B, C, D	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/64083/AF3_results/9uej_1
+main_2026	9TLF	56053	9TLF_1	420	4	A, B, C, D	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/56053/AF3_results/9tlf_1
+main_2026	9WFN	65932	9WFN_1	16	1	B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/65932/AF3_results/9wfn_1
+main_2026	9WFN	65932	9WFN_2	696	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/65932/AF3_results/9wfn_2
+main_2026	9RJB	54010	9RJB_1	177	1	C	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/54010/AF3_results/9rjb_1
+main_2026	9RJB	54010	9RJB_2	177	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/54010/AF3_results/9rjb_2
+main_2026	9RJB	54010	9RJB_3	174	1	D	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/54010/AF3_results/9rjb_3
+main_2026	9RJB	54010	9RJB_4	64	1	B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/54010/AF3_results/9rjb_4
+main_2026	9RJB	54010	9RJB_5	20	1	E	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/54010/AF3_results/9rjb_5
+main_2026	39OZ	79675	39OZ_1	482	2	A, B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/79675/AF3_results/39oz_1
+main_2026	39OZ	79675	39OZ_2	137	2	C, D	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/79675/AF3_results/39oz_2
+main_2026	9Z5I	73816	9Z5I_1	580	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/73816/AF3_results/9z5i_1
+main_2026	9WUF	66260	9WUF_1	1272	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/66260/AF3_results/9wuf_1
+main_2026	9XBS	66710	9XBS_1	577	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/66710/AF3_results/9xbs_1
+main_2026	9VES	65016	9VES_1	638	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/65016/AF3_results/9ves_1
+main_2026	9X9K	66669	9X9K_1	902	2	A, B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/66669/AF3_results/9x9k_1
+main_2026	9XQU	67122	9XQU_1	485	4	A, B, a, b	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/67122/AF3_results/9xqu_1
+main_2026	28YC	56958	28YC_1	142	5	A, B, C, D, E	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/56958/AF3_results/28yc_1
+main_2026	9X5F	66586	9X5F_1	350	1	B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/66586/AF3_results/9x5f_1
+main_2026	9X5F	66586	9X5F_2	593	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/66586/AF3_results/9x5f_2
+main_2026	21GL	67656	21GL_1	198	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/67656/AF3_results/21gl_1
+main_2026	21GL	67656	21GL_2	181	1	B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/67656/AF3_results/21gl_2
+main_2026	21GL	67656	21GL_3	202	1	C	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/67656/AF3_results/21gl_3
+main_2026	21GL	67656	21GL_4	188	1	D	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/67656/AF3_results/21gl_4
+main_2026	9TGP	55907	9TGP_1	577	1	A	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/55907/AF3_results/9tgp_1
+main_2026	9TGP	55907	9TGP_2	1259	1	B	${MICA_BENCHMARK_ROOT}/02_repositories/MICA/input/55907/AF3_results/9tgp_2

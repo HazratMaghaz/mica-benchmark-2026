@@ -1,0 +1,13 @@
+diff --git a/utils/predict.py b/utils/predict.py
+index fb0ff1d..ea5cf0d 100644
+--- a/utils/predict.py
++++ b/utils/predict.py
+@@ -171,7 +171,7 @@ class CryoEMPredictor:
+             return 1
+         
+         optimal_size = max(1, int(memory_for_batches / batch_memory))
+-        return min(optimal_size, 8)  # Cap at 8 for stability
++        return min(optimal_size, 1)  # Cap at 8 for stability
+ 
+     def select_processing_strategy(self):
+         """Analyze dataset and select optimal processing strategy."""

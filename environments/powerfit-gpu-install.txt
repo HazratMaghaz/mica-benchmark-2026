@@ -1,0 +1,5 @@
+# Portable installation requirements for isolated CUDA PowerFit environment
+# Note: pyvkfft builds against local CUDA toolkit headers (requires CUDA_HOME and nvcc in PATH).
+powerfit-em==7.0.0
+cupy-cuda12x>=14.0
+pyvkfft>=2025.1

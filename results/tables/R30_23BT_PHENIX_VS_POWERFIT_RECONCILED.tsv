@@ -1,0 +1,3 @@
+variant	docking_backend	recorded_active_wall_s	docking_wall_s_attempt4_resumed	inference_wall_s	refinement_wall_s	process_max_rss_gib_usrbintime	docking_process_max_rss_gib	cgroup_memory_peak_gib	tm_native	ca_prec_pct	ca_qual	seq_match_pct	cc_mask
+MICA_Phenix_original	Phenix 2.2.1-6174 (nproc=1, quick=False)	13160.055	5671.201	64.787	224.067	17.529	17.529	18.21	0.99938	100.0	100.0	100.0	0.8504
+MICA_PowerFit_approved	powerfit-em 7.0.0 CUDA (RTX 5060 Ti, batch=32)	349.621	55.142	47.157	247.322	2.221	0.596	NOT_MEASURED_SEPARATELY	0.99912	100.0	100.0	100.0	0.8331
