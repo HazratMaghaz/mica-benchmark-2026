@@ -19,6 +19,7 @@ PIPELINE_ROOT = Path(__file__).resolve().parent
 if str(PIPELINE_ROOT) not in sys.path:
     sys.path.insert(0, str(PIPELINE_ROOT))
 
+from paths import get_project_root, load_config
 from resource_guard import compute_memory_budget
 from run_benchmark import build_adapter
 from stage_ledger import LockAcquisitionError, StageLedger, exclusive_file_lock
